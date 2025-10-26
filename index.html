@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Ecommerce Joyeria - Natalia Córdoba</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <h1>💎 Joyería Elegante - Natalia Córdoba</h1>
+
+<!-- Filtro por categoría -->
+<label for="categoria">Filtrar por categoría:</label>
+<select id="categoria" onchange="filtrarProductos()">
+  <option value="todos">Todas</option>
+  <option value="anillos">Anillos</option>
+  <option value="collares">Collares</option>
+  <option value="pulseras">Pulseras</option>
+  <option value="aretes">Aretes</option>
+</select>
+
+<!-- Contenedor de productos -->
+<div id="productos"></div>
+
+<!-- Carrito -->
+<div class="carrito">
+  <h2>🛍️ Carrito de Compras</h2>
+  <ul id="lista-carrito"></ul>
+  <p><strong>Total: $<span id="total">0.00</span></strong></p>
+  <p><strong>Cantidad de productos: <span id="cantidad">0</span></strong></p>
+
+  <button class="vaciar" onclick="vaciarCarrito()">🧼 Vaciar Carrito</button>
+  <button class="finalizar" onclick="simularPago()">💳 Pagar con PayPal</button>
+</div>
+<!-- Botón de pago con PayPal -->
+<div id="paypal-button-container" style="margin-top: 20px;"></div>
+<!-- SDK oficial de PayPal (sandbox para simulación, no requiere cuenta real) -->
+<script src="https://www.paypal.com/sdk/js?client-id=test&currency=USD"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
